@@ -1,2 +1,2 @@
 # app-ads.txt for breezybits.com
-# The AdMob publisher line will be added after the AdMob account is created.
+google.com, pub-3625978313898161, DIRECT, f08c47fec0942fa0
